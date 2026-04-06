@@ -18,7 +18,6 @@ public class ShoppingList {
         System.out.println("Now here comes my 2 favorite movies");
         System.out.println("how to train a dragon");
         System.out.println("porco rosso - studio ghibli");
-        System.out.println("porco rosso - studio ghibli");
 
     }
 }
